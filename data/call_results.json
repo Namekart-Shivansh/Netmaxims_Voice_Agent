@@ -1,0 +1,266 @@
+[
+  {
+    "call_timestamp": "2026-03-30T11:48:41.116968+05:30",
+    "lead_name": "Ms. Neha Gupta",
+    "lead_company": "InsureHub",
+    "person_id": "demo-lead-002",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 60,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "STAFF_AUGMENTATION",
+        "raw_response": "React frontend and Node.js backend developers needed for dedicated team model"
+      },
+      {
+        "category": "team_size",
+        "detail": "3_SENIOR_DEVELOPERS",
+        "raw_response": "3 senior developers - React frontend and Node.js backend"
+      },
+      {
+        "category": "timeline",
+        "detail": "3_TO_6_MONTHS",
+        "raw_response": "Minimum 6 months commitment with possible extension"
+      },
+      {
+        "category": "budget",
+        "detail": "15L_TO_50L",
+        "raw_response": "35 to 40 lakh per month for 3 senior developers"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "Ms. Neha Gupta - appears to be decision maker for hiring"
+      }
+    ],
+    "pain_points": [],
+    "meeting_booked": {
+      "preferred_date": "2026-04-01",
+      "preferred_time": "16:00",
+      "notes": "Meeting with Ms. Neha Gupta for dedicated React and Node.js developers team, 6 months minimum commitment, budget 35-40 lakh per month for 3 senior developers."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: STAFF_AUGMENTATION\n- team_size: 3_SENIOR_DEVELOPERS\n- timeline: 3_TO_6_MONTHS\n- budget: 15L_TO_50L\n- decision_maker: DECISION_MAKER\n\nMeeting Booked: 2026-04-01 16:00\n\nQualification Score: 60/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T12:26:28.370128+05:30",
+    "lead_name": "Ms. Neha Gupta",
+    "lead_company": "InsureHub",
+    "person_id": "demo-lead-002",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T12:53:49.638935+05:30",
+    "lead_name": "Ms. Neha Gupta",
+    "lead_company": "InsureHub",
+    "person_id": "demo-lead-002",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 75,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "WEB_APP",
+        "raw_response": "Web app, React frontend और JS backend"
+      },
+      {
+        "category": "team_size",
+        "detail": "2_TO_3_SENIOR_DEVELOPERS",
+        "raw_response": "दो से तीन senior developers चाहिए"
+      },
+      {
+        "category": "timeline",
+        "detail": "IMMEDIATE",
+        "raw_response": "अभी immediate ही रहा हूं"
+      },
+      {
+        "category": "features",
+        "detail": "DEVELOPMENT_SCOPE_FLEXIBLE",
+        "raw_response": "Development only, scope flexible based on user requirements"
+      },
+      {
+        "category": "budget",
+        "detail": "15L_TO_50L",
+        "raw_response": "तीस से चालीस लाख"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "मैं ही hiring manager हूं, so taking the diseases."
+      }
+    ],
+    "pain_points": [],
+    "meeting_booked": {
+      "preferred_date": "2026-03-31",
+      "preferred_time": "14:00",
+      "notes": "Dedicated React and JS senior developers hiring for new web app, immediate start, 2-3 senior devs, 6 months minimum commitment, budget 30-40L, hiring manager decision maker."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: WEB_APP\n- team_size: 2_TO_3_SENIOR_DEVELOPERS\n- timeline: IMMEDIATE\n- features: DEVELOPMENT_SCOPE_FLEXIBLE\n- budget: 15L_TO_50L\n- decision_maker: DECISION_MAKER\n\nMeeting Booked: 2026-03-31 14:00\n\nQualification Score: 75/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T15:26:30.270773+05:30",
+    "lead_name": "Mr. Aryan Sharma",
+    "lead_company": "AuraFit Fitness",
+    "person_id": "demo-lead-003",
+    "inquiry_source": "website",
+    "stage": "CALLBACK_SCHEDULED",
+    "outcome": "CALLBACK",
+    "qualification_score": 40,
+    "requirements": [
+      {
+        "category": "budget",
+        "detail": "UNDER_5L",
+        "raw_response": "2 lakh monthly budget, bootstrapped situation"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "Main hi final decision lunga"
+      }
+    ],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": {
+      "callback_date": "2026-04-13",
+      "phone_number": "+919876543210",
+      "person_id": "demo-lead-003",
+      "reason": "Client interested but not ready for meeting now, wants to follow-up next week",
+      "notes": "Follow-up call to discuss project readiness and next steps"
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- budget: UNDER_5L\n- decision_maker: DECISION_MAKER\n\nCallback Scheduled: 2026-04-13 Reason: Client interested but not ready for meeting now, wants to follow-up next week\n\nQualification Score: 40/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T17:22:11.441749+05:30",
+    "lead_name": "Mr. Aman Verma",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "CALLBACK_SCHEDULED",
+    "outcome": "CALLBACK",
+    "qualification_score": 50,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "MOBILE_APP + WEB_APP",
+        "raw_response": "patient management system ke liye mobile app plus web portal"
+      },
+      {
+        "category": "scale",
+        "detail": "50 doctors initially, scalable to 200+",
+        "raw_response": "50 doctors use करेंगे, scale up to 200 plus"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "quarter 2 mein start karna"
+      },
+      {
+        "category": "features",
+        "detail": "appointment booking, patient records, prescription management",
+        "raw_response": "appointment booking, patient records plus prescription management"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Paper-based manual processes causing time wastage and low patient satisfaction",
+        "business_impact": "Doctors frustrated, increased patient dissatisfaction, operational inefficiency"
+      }
+    ],
+    "meeting_booked": null,
+    "callback_scheduled": {
+      "callback_date": "2026-04-06",
+      "phone_number": "+919876543210",
+      "person_id": "demo-lead-004",
+      "reason": "CEO se approval lena hai before meeting",
+      "notes": "Follow-up call scheduled as per prospect request"
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: MOBILE_APP + WEB_APP\n- scale: 50 doctors initially, scalable to 200+\n- timeline: 1_TO_3_MONTHS\n- features: appointment booking, patient records, prescription management\n\nPain Points:\n- Paper-based manual processes causing time wastage and low patient satisfaction (Impact: Doctors frustrated, increased patient dissatisfaction, operational inefficiency)\n\nCallback Scheduled: 2026-04-06 Reason: CEO se approval lena hai before meeting\n\nQualification Score: 50/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T17:57:37.993087+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "solo",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_INTERESTED",
+    "qualification_score": 45,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "WEB_APP",
+        "raw_response": "inquired about web application"
+      },
+      {
+        "category": "app_type",
+        "detail": "E_COMMERCE",
+        "raw_response": "Flipkart जैसी website with payment, listing, order tracking"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "दो तीन हफ्ते में start करना चाहते हैं"
+      },
+      {
+        "category": "budget",
+        "detail": "1L_TO_2L",
+        "raw_response": "एक दो लाख के अंदर"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "solo founder, ही final decision लेंगे"
+      },
+      {
+        "category": "app_type",
+        "detail": "E_COMMERCE",
+        "raw_response": "Flipkart like e-commerce website with payment, listing, order tracking"
+      },
+      {
+        "category": "timeline",
+        "detail": "2_TO_3_WEEKS",
+        "raw_response": "2-3 haftah (2-3 weeks)"
+      },
+      {
+        "category": "budget",
+        "detail": "UNDER_5L",
+        "raw_response": "1-2 lakh ke andar (1-2 lakh budget)"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "solo founder, main decide karunga"
+      }
+    ],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": {
+      "reason": "Budget constraints for full e-commerce platform"
+    },
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: WEB_APP\n- app_type: E_COMMERCE\n- timeline: 1_TO_3_MONTHS\n- budget: 1L_TO_2L\n- decision_maker: DECISION_MAKER\n- app_type: E_COMMERCE\n- timeline: 2_TO_3_WEEKS\n- budget: UNDER_5L\n- decision_maker: DECISION_MAKER\n\nNot Interested: Budget constraints for full e-commerce platform\n\nQualification Score: 45/100"
+  }
+]
