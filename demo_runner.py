@@ -4,6 +4,7 @@ Run this before each demo call to load a fresh lead into the agent's context.
 Usage:
     python demo_runner.py              # fetch next NEW lead
     python demo_runner.py <person_id>  # fetch a specific lead by ID
+    python demo_runner.py --list       # list all NEW leads
 """
 import asyncio
 import json
@@ -18,31 +19,48 @@ from crm import init_crm, fetch_pending_leads, fetch_lead_by_id
 
 CALL_CONTEXT_PATH = Path(__file__).resolve().parent / "data" / "call_context.json"
 
+# Map TwentyCRM SELECT values to our internal inquiry_source format
+_SOURCE_MAP = {
+    "WEBSITE": "website",
+    "FORM": "form",
+    "SOCIAL": "social",
+    "REFERRAL": "referral",
+    "LINKEDIN": "linkedin",
+    "EVENT": "event",
+    "CAMPAIGN": "campaign",
+    "COLD": "cold",
+}
+
 
 def _person_to_context(person: dict) -> dict:
     """Convert a TwentyCRM Person record to our call_context.json format."""
-    # TwentyCRM Person fields: id, name (first/last), phone, company, emails, etc.
-    # Field names may vary based on TwentyCRM version and custom fields.
-    first = person.get("name", {}).get("firstName", "") if isinstance(person.get("name"), dict) else ""
-    last = person.get("name", {}).get("lastName", "") if isinstance(person.get("name"), dict) else ""
-    full_name = f"{first} {last}".strip() or person.get("firstName", "") + " " + person.get("lastName", "")
-    full_name = full_name.strip() or "the contact"
+    # Name: TwentyCRM stores as { firstName, lastName }
+    name_obj = person.get("name", {})
+    if isinstance(name_obj, dict):
+        first = name_obj.get("firstName", "")
+        last = name_obj.get("lastName", "")
+    else:
+        first, last = "", ""
+    full_name = f"{first} {last}".strip() or "the contact"
 
-    # Try to get phone from various possible field locations
-    phone = person.get("phone", "") or person.get("phones", {})
-    if isinstance(phone, dict):
-        phone = phone.get("primaryPhoneNumber", "") or ""
-    if isinstance(phone, list) and phone:
-        phone = phone[0].get("number", "") if isinstance(phone[0], dict) else str(phone[0])
+    # Phone: TwentyCRM stores as { primaryPhoneNumber, primaryPhoneCallingCode, ... }
+    phones = person.get("phones", {})
+    phone = ""
+    if isinstance(phones, dict):
+        phone = phones.get("primaryPhoneNumber", "") or ""
+        calling_code = phones.get("primaryPhoneCallingCode", "")
+        if calling_code and phone and not phone.startswith("+"):
+            phone = f"{calling_code}{phone}"
 
-    # Try to get company name
+    # Company: linked via companyId, depth=1 expands it
     company = ""
-    if person.get("company"):
-        comp = person["company"]
-        company = comp.get("name", "") if isinstance(comp, dict) else str(comp)
+    comp = person.get("company")
+    if isinstance(comp, dict):
+        company = comp.get("name", "")
 
-    # Determine inquiry source from custom fields or default to "website"
-    source = person.get("inquirySource", "website") or "website"
+    # Inquiry source: custom SELECT field, map to our internal format
+    raw_source = person.get("inquirySource", "") or ""
+    source = _SOURCE_MAP.get(raw_source, raw_source.lower() if raw_source else "website") or "website"
 
     return {
         "lead_name": full_name,
@@ -62,7 +80,25 @@ async def main():
         print("ERROR: Could not connect to TwentyCRM. Check TWENTY_CRM_URL and TWENTY_CRM_API_KEY in .env")
         sys.exit(1)
 
-    person_id = sys.argv[1] if len(sys.argv) > 1 else None
+    # --list mode: show all NEW leads
+    if "--list" in sys.argv:
+        leads = await fetch_pending_leads(limit=20)
+        if not leads:
+            print("No NEW leads found in CRM.")
+            return
+        print(f"\n{'ID':<40} {'Name':<25} {'Source':<12} {'Phone'}")
+        print("-" * 100)
+        for p in leads:
+            name_obj = p.get("name", {})
+            name = f"{name_obj.get('firstName', '')} {name_obj.get('lastName', '')}".strip()
+            source = p.get("inquirySource", "")
+            phones = p.get("phones", {})
+            phone = phones.get("primaryPhoneNumber", "") if isinstance(phones, dict) else ""
+            print(f"{p.get('id', '?'):<40} {name:<25} {source:<12} {phone}")
+        print(f"\nTotal: {len(leads)} NEW leads")
+        return
+
+    person_id = sys.argv[1] if len(sys.argv) > 1 and not sys.argv[1].startswith("-") else None
 
     if person_id:
         # Fetch specific lead by ID
@@ -75,7 +111,7 @@ async def main():
         # Fetch next NEW lead
         leads = await fetch_pending_leads(limit=1)
         if not leads:
-            print("No NEW leads found in CRM. Seed some leads first.")
+            print("No NEW leads found in CRM. Run: python crm_setup.py --seed")
             sys.exit(1)
         person = leads[0]
         print(f"Fetched next NEW lead: {person.get('id', 'unknown')}")
@@ -91,6 +127,7 @@ async def main():
     print(f"  Company: {context['lead_company'] or '(none)'}")
     print(f"  Phone:   {context['phone_number'] or '(none)'}")
     print(f"  Source:  {context['inquiry_source']}")
+    print(f"  Inquiry: {context['inquiry_details'] or '(none)'}")
     print(f"  ID:      {context['person_id']}")
     print(f"\nReady to run: python agent.py dev")
 

@@ -1,9 +1,9 @@
 {
-  "lead_name": "Mr. Amit Patel",
-  "person_id": "demo-lead-004",
-  "lead_company": "MediCare Solutions",
-  "phone_number": "+919876543210",
-  "inquiry_source": "website",
-  "inquiry_details": "require web + mobile app for patient management system",
+  "lead_name": "Neha Gupta",
+  "person_id": "063d2f3d-b9da-4407-b38c-c7f4d53718e7",
+  "lead_company": "EduTech Start",
+  "phone_number": "+919898765432",
+  "inquiry_source": "linkedin",
+  "inquiry_details": "Building an LMS platform for online coaching institute, need mobile app",
   "language_preference": "hi-IN"
 }

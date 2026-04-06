@@ -262,5 +262,848 @@
     },
     "recording_consent": "true",
     "call_summary": "Requirements:\n- app_type: WEB_APP\n- app_type: E_COMMERCE\n- timeline: 1_TO_3_MONTHS\n- budget: 1L_TO_2L\n- decision_maker: DECISION_MAKER\n- app_type: E_COMMERCE\n- timeline: 2_TO_3_WEEKS\n- budget: UNDER_5L\n- decision_maker: DECISION_MAKER\n\nNot Interested: Budget constraints for full e-commerce platform\n\nQualification Score: 45/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T23:23:43.383716+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "unknown",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T23:29:07.951647+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "unknown",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-30T23:34:54.135426+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T12:48:54.577557+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 60,
+    "requirements": [
+      {
+        "category": "scale",
+        "detail": "50 to 200 users",
+        "raw_response": "50 ke round use karenge, later 200 plus scale karenge"
+      },
+      {
+        "category": "features",
+        "detail": "appointment booking, patient records, prescription management",
+        "raw_response": "appointment booking, patient records, prescription management"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "Kab tak aap is project ko start karna chahte hain?"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "INFLUENCER",
+        "raw_response": "Main project manager hoon, CEO ka approval lagega"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Paper based patient management system causing difficulties and doctor frustration",
+        "business_impact": "Slowing down processes and affecting doctor satisfaction"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-02",
+      "preferred_time": "11:00",
+      "notes": "Patient management system discussion with CEO approval needed"
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- scale: 50 to 200 users\n- features: appointment booking, patient records, prescription management\n- timeline: 1_TO_3_MONTHS\n- decision_maker: INFLUENCER\n\nPain Points:\n- Paper based patient management system causing difficulties and doctor frustration (Impact: Slowing down processes and affecting doctor satisfaction)\n\nMeeting Booked: 2026-04-02 11:00\n\nQualification Score: 60/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T15:21:45.111731+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "false",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T15:57:25.415311+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "WRONG_NUMBER",
+    "outcome": "WRONG_NUMBER",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": {
+      "reason": "wrong_number"
+    },
+    "recording_consent": "unknown",
+    "call_summary": "Not Interested: wrong_number\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T15:58:43.262434+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "WRONG_NUMBER",
+    "outcome": "WRONG_NUMBER",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": {
+      "reason": "wrong_number"
+    },
+    "recording_consent": "unknown",
+    "call_summary": "Not Interested: wrong_number\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T16:10:55.075432+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "WRONG_NUMBER",
+    "outcome": "WRONG_NUMBER",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": {
+      "reason": "wrong_number"
+    },
+    "recording_consent": "unknown",
+    "call_summary": "Not Interested: wrong_number\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-03-31T16:27:46.373767+05:30",
+    "lead_name": "Mr. Amit Patel",
+    "lead_company": "MediCare Solutions",
+    "person_id": "demo-lead-004",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 50,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "WEB_APP",
+        "raw_response": "web app for patient management system"
+      },
+      {
+        "category": "app_type",
+        "detail": "MOBILE_APP",
+        "raw_response": "mobile app for patient management system"
+      },
+      {
+        "category": "scale",
+        "detail": "50 to 200+ users",
+        "raw_response": "50 doctors initially, scaling to 200+"
+      },
+      {
+        "category": "features",
+        "detail": "appointment booking, prescription management, patient records management",
+        "raw_response": "appointment booking, prescription management, patient records management"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "within next 1 to 3 months"
+      },
+      {
+        "category": "timeline",
+        "detail": "BEYOND_6_MONTHS",
+        "raw_response": "end of this year"
+      },
+      {
+        "category": "timeline",
+        "detail": "3_TO_6_MONTHS",
+        "raw_response": "end of this year"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "INFLUENCER",
+        "raw_response": "project manager, CEO approval needed"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Paper based patient record management causing difficulty and doctor frustration",
+        "business_impact": "Delays and frustration affecting operations"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-02",
+      "preferred_time": "14:00",
+      "notes": "Discuss patient management system with appointment booking, prescription and records management, decision maker is CEO, timeline end of year."
+    },
+    "callback_scheduled": {
+      "callback_date": "2026-04-16",
+      "phone_number": "+919876543210",
+      "person_id": "demo-lead-004",
+      "reason": "Follow-up as requested for CEO approval",
+      "notes": "Scheduled follow-up call after 15 April as per client request."
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: WEB_APP\n- app_type: MOBILE_APP\n- scale: 50 to 200+ users\n- features: appointment booking, prescription management, patient records management\n- timeline: 1_TO_3_MONTHS\n- timeline: BEYOND_6_MONTHS\n- timeline: 3_TO_6_MONTHS\n- decision_maker: INFLUENCER\n\nPain Points:\n- Paper based patient record management causing difficulty and doctor frustration (Impact: Delays and frustration affecting operations)\n\nMeeting Booked: 2026-04-02 14:00\n\nCallback Scheduled: 2026-04-16 Reason: Follow-up as requested for CEO approval\n\nQualification Score: 50/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T10:49:32.857831+05:30",
+    "lead_name": "Mr. Sagar Desai",
+    "lead_company": "EventPro",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": {
+      "preferred_date": "2026-04-04",
+      "preferred_time": "16:00",
+      "notes": "Introductory meeting with Sagar Desai from EventPro regarding event management platform with ticketing and attendee training."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Meeting Booked: 2026-04-04 16:00\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T11:59:03.487685+05:30",
+    "lead_name": "Mr. Sagar Desai",
+    "lead_company": "EventPro",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 70,
+    "requirements": [
+      {
+        "category": "unknown",
+        "detail": "EventPro business software inquiry",
+        "raw_response": "Software development inquiry for EventPro"
+      },
+      {
+        "category": "custom_software",
+        "detail": "Event management platform with ticketing and attendant tracking",
+        "raw_response": "Event management platform with ticketing and attendant tracking"
+      },
+      {
+        "category": "scale",
+        "detail": "Estimate of users or attendees",
+        "raw_response": "Users/attendees estimate not yet specified"
+      },
+      {
+        "category": "scale",
+        "detail": "Not specified yet, planning to scale later",
+        "raw_response": "Will scale later"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "Project start in 1 to 3 months"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "Main hi final decision lunga"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Previous agency ne 3 month ke project mein 5 month liye aur baad mein ghost kar diya, trust issue hai.",
+        "business_impact": "Project delay aur payment loss hua."
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-06",
+      "preferred_time": "14:00",
+      "notes": "Event management platform with ticketing and attendant tracking for EventPro, trust building focus."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- unknown: EventPro business software inquiry\n- custom_software: Event management platform with ticketing and attendant tracking\n- scale: Estimate of users or attendees\n- scale: Not specified yet, planning to scale later\n- timeline: 1_TO_3_MONTHS\n- decision_maker: DECISION_MAKER\n\nPain Points:\n- Previous agency ne 3 month ke project mein 5 month liye aur baad mein ghost kar diya, trust issue hai. (Impact: Project delay aur payment loss hua.)\n\nMeeting Booked: 2026-04-06 14:00\n\nQualification Score: 70/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T12:13:02.485470+05:30",
+    "lead_name": "Mr. Deepak Verma",
+    "lead_company": "EduLearn",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 100,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "CUSTOM_SOFTWARE",
+        "raw_response": "learning management system"
+      },
+      {
+        "category": "scale",
+        "detail": "50000 users",
+        "raw_response": "50k users"
+      },
+      {
+        "category": "current_state",
+        "detail": "partially built system, needs scaling",
+        "raw_response": "thoda bana hua hai, scale karna hai"
+      },
+      {
+        "category": "budget",
+        "detail": "UNKNOWN",
+        "raw_response": "budget ke baare mein puchna tha"
+      },
+      {
+        "category": "timeline",
+        "detail": "UNKNOWN",
+        "raw_response": "timeline ke baare mein puchna tha"
+      },
+      {
+        "category": "features",
+        "detail": "login, authentication, billing, courses, test, scalable",
+        "raw_response": "login, authentication, billing, courses, test, scalable LMS"
+      },
+      {
+        "category": "budget",
+        "detail": "5L_TO_15L",
+        "raw_response": "5 lakhs plus"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "main founder hoon, decision maker"
+      },
+      {
+        "category": "timeline",
+        "detail": "IMMEDIATE",
+        "raw_response": "2 months mein launch karna hai"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Existing system ko scale karna hai 50k users tak with billing and test features",
+        "business_impact": "Current system scale na hone se growth aur user experience pe impact"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-04",
+      "preferred_time": "11:00",
+      "notes": "Discuss custom LMS for 50k users with login, billing, courses, and test features; launch in 2 months; decision maker: founder"
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: CUSTOM_SOFTWARE\n- scale: 50000 users\n- current_state: partially built system, needs scaling\n- budget: UNKNOWN\n- timeline: UNKNOWN\n- features: login, authentication, billing, courses, test, scalable\n- budget: 5L_TO_15L\n- decision_maker: DECISION_MAKER\n- timeline: IMMEDIATE\n\nPain Points:\n- Existing system ko scale karna hai 50k users tak with billing and test features (Impact: Current system scale na hone se growth aur user experience pe impact)\n\nMeeting Booked: 2026-04-04 11:00\n\nQualification Score: 100/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T13:11:07.403246+05:30",
+    "lead_name": "Mr. Deepak Verma",
+    "lead_company": "EduLearn",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "CALLBACK_SCHEDULED",
+    "outcome": "CALLBACK",
+    "qualification_score": 95,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "LMS",
+        "raw_response": "learning management system बनाना है"
+      },
+      {
+        "category": "app_type",
+        "detail": "CUSTOM_SOFTWARE",
+        "raw_response": "learning management system for 50,000 users"
+      },
+      {
+        "category": "scale",
+        "detail": "50,000 users",
+        "raw_response": "50 k users"
+      },
+      {
+        "category": "features",
+        "detail": "course listing, student purchase, automated billing",
+        "raw_response": "calls वग़ैरह listed होंगे, students buy कर सकेंगे courses, billing automate"
+      },
+      {
+        "category": "team_size",
+        "detail": "in-house",
+        "raw_response": "in house बना है"
+      },
+      {
+        "category": "budget",
+        "detail": "ABOVE_50L",
+        "raw_response": "budget क्या होगा?"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "दो months में launch करना है"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "मैं जल्दी इसका decision ले लूंगा"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Current system scale नहीं कर रहा",
+        "business_impact": "नया system बनाना पड़ रहा है"
+      },
+      {
+        "pain": "Current system cannot scale to 50,000 users, need automation for billing and course purchase",
+        "business_impact": "Growth limited, manual work increases, revenue leakage possible"
+      },
+      {
+        "pain": "Freelancer is quoting very low, but concern about scalability and long-term support",
+        "business_impact": "Risk of project not scaling or lack of support post-launch"
+      }
+    ],
+    "meeting_booked": null,
+    "callback_scheduled": {
+      "callback_date": "2026-04-03",
+      "phone_number": "+919876543210",
+      "person_id": "demo-lead-008",
+      "reason": "CEO से discuss करना है, उसके बाद decision लेंगे",
+      "notes": "LMS for 50,000 users, freelancer vs agency comparison, budget concern"
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: LMS\n- app_type: CUSTOM_SOFTWARE\n- scale: 50,000 users\n- features: course listing, student purchase, automated billing\n- team_size: in-house\n- budget: ABOVE_50L\n- timeline: 1_TO_3_MONTHS\n- decision_maker: DECISION_MAKER\n\nPain Points:\n- Current system scale नहीं कर रहा (Impact: नया system बनाना पड़ रहा है)\n- Current system cannot scale to 50,000 users, need automation for billing and course purchase (Impact: Growth limited, manual work increases, revenue leakage possible)\n- Freelancer is quoting very low, but concern about scalability and long-term support (Impact: Risk of project not scaling or lack of support post-launch)\n\nCallback Scheduled: 2026-04-03 Reason: CEO से discuss करना है, उसके बाद decision लेंगे\n\nQualification Score: 95/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T14:59:59.944723+05:30",
+    "lead_name": "Mr. Deepak Verma",
+    "lead_company": "EduLearn",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 75,
+    "requirements": [
+      {
+        "category": "e_learning",
+        "detail": "50000 users",
+        "raw_response": "learning management system bana rahe hain 50,000 users ke liye"
+      },
+      {
+        "category": "custom_software",
+        "detail": "SCALE",
+        "raw_response": "scale karna hai existing system ko 50,000 users ke liye"
+      },
+      {
+        "category": "custom_software",
+        "detail": "100 plus sales team",
+        "raw_response": "current sales 100 plus hai"
+      },
+      {
+        "category": "features",
+        "detail": "login, account management, courses purchase, payment and billing",
+        "raw_response": "login, account, courses buy, payment, billing"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "main decide karunga"
+      },
+      {
+        "category": "timeline",
+        "detail": "IMMEDIATE",
+        "raw_response": "2 months mein launch karna hai"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "main hi founder aur decision maker hoon"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Latency aur server restart ki problem, system users ko handle nahi kar pa raha",
+        "business_impact": "Business growth ruk rahi hai"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-07",
+      "preferred_time": "14:00",
+      "notes": "LMS project, scaling existing system, tech discussion, decision maker founder."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- e_learning: 50000 users\n- custom_software: SCALE\n- custom_software: 100 plus sales team\n- features: login, account management, courses purchase, payment and billing\n- decision_maker: DECISION_MAKER\n- timeline: IMMEDIATE\n- decision_maker: DECISION_MAKER\n\nPain Points:\n- Latency aur server restart ki problem, system users ko handle nahi kar pa raha (Impact: Business growth ruk rahi hai)\n\nMeeting Booked: 2026-04-07 14:00\n\nQualification Score: 75/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T15:30:25.069140+05:30",
+    "lead_name": "Mr. Deepak Verma",
+    "lead_company": "EduLearn",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 25,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "WEB_APP",
+        "raw_response": "learning management system"
+      },
+      {
+        "category": "scale",
+        "detail": "SMALL_SCALE",
+        "raw_response": "small scale LMS"
+      },
+      {
+        "category": "scale",
+        "detail": "SCALING",
+        "raw_response": "scale karna hai"
+      },
+      {
+        "category": "features",
+        "detail": "scaling options, improvements",
+        "raw_response": "features chahiye jo abhi missing hain ya improve karna chahte ho"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "main hi final decision lunga"
+      }
+    ],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: WEB_APP\n- scale: SMALL_SCALE\n- scale: SCALING\n- features: scaling options, improvements\n- decision_maker: DECISION_MAKER\n\nQualification Score: 25/100"
+  },
+  {
+    "call_timestamp": "2026-04-01T16:38:51.526350+05:30",
+    "lead_name": "Mr. Deepak Verma",
+    "lead_company": "EduLearn",
+    "person_id": "demo-lead-008",
+    "inquiry_source": "website",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 5,
+    "requirements": [],
+    "pain_points": [],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "false",
+    "call_summary": "No data captured.\n\nQualification Score: 5/100"
+  },
+  {
+    "call_timestamp": "2026-04-02T11:23:22.846242+05:30",
+    "lead_name": "Rajesh Sharma",
+    "lead_company": "TechSolutions India",
+    "person_id": "c0b48410-46f7-44f5-839b-50c66da9bfa3",
+    "inquiry_source": "website",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 55,
+    "requirements": [
+      {
+        "category": "custom_software",
+        "detail": "CRM with inventory management and customization",
+        "raw_response": "customized CRM with inventory management and customization needed"
+      },
+      {
+        "category": "scale",
+        "detail": "15 to 20 users",
+        "raw_response": "15 se 20 log use karenge"
+      },
+      {
+        "category": "features",
+        "detail": "customer management, inventory tracking, billing, reporting dashboard",
+        "raw_response": "customer management, inventory tracking, billing, reporting dashboard"
+      },
+      {
+        "category": "budget",
+        "detail": "5L_TO_15L",
+        "raw_response": "roughly 10 to 15 lakh budget"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Manual inventory tracking aur limited customization in current CRM causing hectic management",
+        "business_impact": "Reduced productivity and increased manual errors"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-04",
+      "preferred_time": "11:00",
+      "notes": "Custom CRM with inventory management for TechSolutions India, decision maker: CTO Rajesh Sharma"
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- custom_software: CRM with inventory management and customization\n- scale: 15 to 20 users\n- features: customer management, inventory tracking, billing, reporting dashboard\n- budget: 5L_TO_15L\n\nPain Points:\n- Manual inventory tracking aur limited customization in current CRM causing hectic management (Impact: Reduced productivity and increased manual errors)\n\nMeeting Booked: 2026-04-04 11:00\n\nQualification Score: 55/100"
+  },
+  {
+    "call_timestamp": "2026-04-02T12:14:55.828246+05:30",
+    "lead_name": "Priya Patel",
+    "lead_company": "Fashion Boutique",
+    "person_id": "f0011cd4-5142-4ba9-b581-240512d3058a",
+    "inquiry_source": "social",
+    "stage": "DISQUALIFIED",
+    "outcome": "NOT_QUALIFIED",
+    "qualification_score": 30,
+    "requirements": [
+      {
+        "category": "e_commerce",
+        "detail": "Order automation, payment gateway integration",
+        "raw_response": "Order automation and payment gateway integration to replace manual Instagram and WhatsApp orders"
+      },
+      {
+        "category": "scale",
+        "detail": "Hundreds of customers",
+        "raw_response": "Mostly orders from Instagram, physical store with 15 staff"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Manual order processing from Instagram and WhatsApp causing mess and inefficiency",
+        "business_impact": "Time waste and errors in order and payment handling"
+      }
+    ],
+    "meeting_booked": null,
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- e_commerce: Order automation, payment gateway integration\n- scale: Hundreds of customers\n\nPain Points:\n- Manual order processing from Instagram and WhatsApp causing mess and inefficiency (Impact: Time waste and errors in order and payment handling)\n\nQualification Score: 30/100"
+  },
+  {
+    "call_timestamp": "2026-04-02T12:42:17.118189+05:30",
+    "lead_name": "Priya Patel",
+    "lead_company": "Fashion Boutique",
+    "person_id": "f0011cd4-5142-4ba9-b581-240512d3058a",
+    "inquiry_source": "social",
+    "stage": "MEETING_BOOKED",
+    "outcome": "MEETING_BOOKED",
+    "qualification_score": 70,
+    "requirements": [
+      {
+        "category": "e_commerce",
+        "detail": "e-commerce app with payment gateway",
+        "raw_response": "Want an e-commerce app for our fashion boutique with payment gateway"
+      },
+      {
+        "category": "features",
+        "detail": "photos display, categories, payment gateway, order tracking",
+        "raw_response": "Proper shopping experience with good photos, categories, payment gateway, order tracking"
+      },
+      {
+        "category": "scale",
+        "detail": "hundreds to thousands of users/customers",
+        "raw_response": "Planning to scale with more physical stores and online, so hundreds to thousands of users"
+      },
+      {
+        "category": "scale",
+        "detail": "physical stores plus online scale, users/orders not specified",
+        "raw_response": "Planning to scale with more physical stores and online presence"
+      },
+      {
+        "category": "scale",
+        "detail": "100-600 monthly orders",
+        "raw_response": "100-600 monthly orders expected"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "Planning to start within 1 to 3 months"
+      },
+      {
+        "category": "timeline",
+        "detail": "1_TO_3_MONTHS",
+        "raw_response": "Planning to start within 1 to 3 months"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "DECISION_MAKER",
+        "raw_response": "Priya is decision maker"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Manual order processing from Instagram and WhatsApp causing messiness and inefficiency",
+        "business_impact": "Time waste and potential errors in order handling affecting customer experience"
+      }
+    ],
+    "meeting_booked": {
+      "preferred_date": "2026-04-03",
+      "preferred_time": "14:00",
+      "notes": "Fashion Boutique e-commerce app with payment gateway, order tracking, scaling to 500-600 monthly orders, decision by Priya and husband, launch by October."
+    },
+    "callback_scheduled": null,
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- e_commerce: e-commerce app with payment gateway\n- features: photos display, categories, payment gateway, order tracking\n- scale: hundreds to thousands of users/customers\n- scale: physical stores plus online scale, users/orders not specified\n- scale: 100-600 monthly orders\n- timeline: 1_TO_3_MONTHS\n- timeline: 1_TO_3_MONTHS\n- decision_maker: DECISION_MAKER\n\nPain Points:\n- Manual order processing from Instagram and WhatsApp causing messiness and inefficiency (Impact: Time waste and potential errors in order handling affecting customer experience)\n\nMeeting Booked: 2026-04-03 14:00\n\nQualification Score: 70/100"
+  },
+  {
+    "call_timestamp": "2026-04-02T13:04:13.373377+05:30",
+    "lead_name": "Amit Verma",
+    "lead_company": "LogisticsPlus",
+    "person_id": "0dcddec3-728f-496a-b83a-8f342a78a4b5",
+    "inquiry_source": "referral",
+    "stage": "CONTACTED",
+    "outcome": "CALLBACK",
+    "qualification_score": 55,
+    "requirements": [
+      {
+        "category": "custom_software",
+        "detail": "GPS tracking, driver app, dashboard with route optimization",
+        "raw_response": "GPS tracking, driver app aur ek dashboard chahiye jisme route optimization bhi ho"
+      },
+      {
+        "category": "scale",
+        "detail": "50 trucks",
+        "raw_response": "50 trucks"
+      },
+      {
+        "category": "timeline",
+        "detail": "IMMEDIATE",
+        "raw_response": "abhi"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Manual tracking se time waste aur fuel cost badh rahi hai",
+        "business_impact": "Fuel cost badh rahi hai aur time waste ho raha hai"
+      }
+    ],
+    "meeting_booked": null,
+    "callback_scheduled": {
+      "callback_date": "2026-04-16",
+      "phone_number": "+919812345678",
+      "person_id": "0dcddec3-728f-496a-b83a-8f342a78a4b5",
+      "reason": "Amit ji ne bataya ki MD se baat karne ke baad hi meeting schedule karenge, do teen hafton mein follow-up karna hai",
+      "notes": "Follow-up for budget and timeline finalization after MD discussion"
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- custom_software: GPS tracking, driver app, dashboard with route optimization\n- scale: 50 trucks\n- timeline: IMMEDIATE\n\nPain Points:\n- Manual tracking se time waste aur fuel cost badh rahi hai (Impact: Fuel cost badh rahi hai aur time waste ho raha hai)\n\nCallback Scheduled: 2026-04-16 Reason: Amit ji ne bataya ki MD se baat karne ke baad hi meeting schedule karenge, do teen hafton mein follow-up karna hai\n\nQualification Score: 55/100"
+  },
+  {
+    "call_timestamp": "2026-04-05T11:49:44.127515+05:30",
+    "lead_name": "Neha Gupta",
+    "lead_company": "EduTech Start",
+    "person_id": "063d2f3d-b9da-4407-b38c-c7f4d53718e7",
+    "inquiry_source": "linkedin",
+    "stage": "CONTACTED",
+    "outcome": "CALLBACK",
+    "qualification_score": 40,
+    "requirements": [
+      {
+        "category": "app_type",
+        "detail": "MOBILE_APP",
+        "raw_response": "Building an LMS platform for online coaching institute, need mobile app"
+      },
+      {
+        "category": "scale",
+        "detail": "800+ students, 15 teachers",
+        "raw_response": "Aath sau se zyada students aur pandrah teachers"
+      },
+      {
+        "category": "features",
+        "detail": "course builder, live class support, automated attendance, Razorpay payment gateway, progress dashboard, quizzes, assignments",
+        "raw_response": "course builder, live class, automated attendance, Razorpay, dashboard, quizzes, assignments"
+      },
+      {
+        "category": "app_type",
+        "detail": "MOBILE_APP",
+        "raw_response": "mobile app iOS and Android both needed"
+      },
+      {
+        "category": "decision_maker",
+        "detail": "INFLUENCER",
+        "raw_response": "Main product side dekhta hoon, co-founder Rahul ji finance approve karenge"
+      }
+    ],
+    "pain_points": [
+      {
+        "pain": "Current LMS system mein student engagement aur management mein dikkat",
+        "business_impact": "Students ka feedback negative hai aur enrollment kam ho raha hai"
+      },
+      {
+        "pain": "Manual tracking of attendance and payments causing mess and inefficiency",
+        "business_impact": "Teachers stressed and student experience impacted"
+      }
+    ],
+    "meeting_booked": null,
+    "callback_scheduled": {
+      "callback_date": "2026-06-01",
+      "phone_number": "+919898765432",
+      "person_id": "063d2f3d-b9da-4407-b38c-c7f4d53718e7",
+      "reason": "Funding round close hone ke baad project start discuss karna",
+      "notes": "Neha Gupta from EduTech Start, LMS mobile app with integrated features"
+    },
+    "not_interested": null,
+    "recording_consent": "true",
+    "call_summary": "Requirements:\n- app_type: MOBILE_APP\n- scale: 800+ students, 15 teachers\n- features: course builder, live class support, automated attendance, Razorpay payment gateway, progress dashboard, quizzes, assignments\n- app_type: MOBILE_APP\n- decision_maker: INFLUENCER\n\nPain Points:\n- Current LMS system mein student engagement aur management mein dikkat (Impact: Students ka feedback negative hai aur enrollment kam ho raha hai)\n- Manual tracking of attendance and payments causing mess and inefficiency (Impact: Teachers stressed and student experience impacted)\n\nCallback Scheduled: 2026-06-01 Reason: Funding round close hone ke baad project start discuss karna\n\nQualification Score: 40/100"
   }
 ]

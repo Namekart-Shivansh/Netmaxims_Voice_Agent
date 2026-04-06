@@ -130,7 +130,10 @@ Join via [LiveKit Playground](https://agents-playground.livekit.io) in dev mode.
 │   ├── recording_consent.py # Get call recording consent
 │   └── hook_permission.py   # Inbound/outbound opener + permission to talk
 ├── PRD.md                   # Product Requirements Document (living doc)
-└── TEST_SCRIPTS.md          # 10 test personas + edge cases + scoring checklist
+├── TEST_SCRIPTS.md          # 10 test personas + edge cases + scoring checklist
+└── tests/
+    ├── test_agent_eval.py   # DeepEval automated tests (LLM-as-caller + LLM-as-judge)
+    └── eval_results_*.json  # Evaluation run results (scores + full transcripts)
 ```
 
 ## Voice Pipeline

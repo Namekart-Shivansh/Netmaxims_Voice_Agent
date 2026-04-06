@@ -68,3 +68,17 @@ logs/
 
 # Generated assets
 flow_diagram.html
+
+# LiveKit project-specific config (each developer has their own project)
+livekit.toml
+
+# Scratch/copy files
+"agent - Copy.py"
+agent\ -\ Copy.py
+
+# DeepEval telemetry
+.deepeval/
+
+# Eval result artifacts (keep only the reference run)
+tests/eval_results_*.json
+!tests/eval_results_20260403_182651.json

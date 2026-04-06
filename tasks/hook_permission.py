@@ -81,14 +81,14 @@ If user asks who you are or what company — say "Netmaxims Technologies, ek sof
             }
             source_phrase = source_map.get(self._inquiry_source.lower(), self._inquiry_source)
             await self.session.say(
-                f"Aapne {source_phrase} se software development ke baare mein inquiry ki thi. "
-                f"Main uske baare mein baat karna chahta tha. Kya 2 minute baat kar sakte hain?"
+                f"Aapne {source_phrase} se software development ke baare mein contact kiya tha. "
+                f"Main uske baare mein baat karna chahta tha. Kya do minute baat kar sakte hain?"
             )
         else:
             # Outbound — they may not know Netmaxims, brief intro + hook
             await self.session.say(
                 "Hum Netmaxims Technologies se hain, businesses ko custom software solutions provide karte hain. "
-                "Kya aapke paas 2 minute hain baat karne ke liye?"
+                "Kya aapke paas do minute hain baat karne ke liye?"
             )
 
         logger.info("HookPermissionTask: opener + permission question sent")
